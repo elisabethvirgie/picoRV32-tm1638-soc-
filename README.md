@@ -7,7 +7,7 @@ The design is developed using an open-source FPGA toolchain, including Yosys, ne
 The project directory structure is adapted from [oss-cad-suite-tcl-template](https://github.com/arumdapta98/oss-cad-suite-tcl-template).
 
 **Demo Video:** Final Project Demo Video.mp4
-
+https://github.com/user-attachments/assets/def71301-1723-4512-9bbb-9bb9cc382cf8 
 
 ## 1. System Architecture
 
