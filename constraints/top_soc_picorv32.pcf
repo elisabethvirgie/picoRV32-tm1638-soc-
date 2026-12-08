@@ -1,0 +1,51 @@
+# iCESugar v1.5 (iCE40UP5K-SG48) - top_soc_picorv32
+
+set_io clock              35
+
+# PMOD 1
+set_io gpio[0]            10  #P1_1
+set_io gpio[1]            6   #P1_2
+set_io gpio[2]            3   #P1_3
+set_io gpio[3]            48  #P1_4
+set_io gpio[4]            47  #P1_10
+set_io gpio[5]            27  #P3_3 (semula pin 2, dipakai tm_dio)
+set_io gpio[6]            31  #P3_2 (semula pin 4, dipakai tm_clk)
+set_io gpio[7]            34  #P3_1 (semula pin 9, dipakai tm_stb)
+
+# PMOD 2
+set_io gpio[8]            46  #P2_1
+set_io gpio[9]            44  #P2_2
+set_io gpio[10]           42  #P2_3
+set_io gpio[11]           37  #P2_4
+set_io gpio[12]           36  #P2_10
+set_io gpio[13]           38  #P2_9
+set_io gpio[14]           43  #P2_8
+set_io gpio[15]           45  #P2_7
+
+# Modul TM1638 LED&KEY di PMOD 1
+#   VCC -> PMOD1 pin 6 (3V3), GND -> PMOD1 pin 5
+set_io tm_stb             9   #P1_12
+set_io tm_clk             4   #P1_11 (jumper UART P4 harus dilepas)
+set_io tm_dio             2   #P1_10
+
+# PMOD 3
+#set_io P3_1     34 
+#set_io P3_2     31
+#set_io P3_3     27
+#set_io P3_4     25
+#set_io P3_9     23
+#set_io P3_10    26
+#set_io P3_11    28
+#set_io P3_12    32
+
+# PMOD 4
+#set_io P4_1     21
+#set_io P4_2     20
+#set_io P4_3     19
+#set_io P4_4     18
+
+#spi
+#set_io SPI_SS   16
+#set_io SPI_SCK  15
+#set_io SPI_MOSI 17
+#set_io SPI_MISO 14
